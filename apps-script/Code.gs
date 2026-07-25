@@ -19,7 +19,6 @@ function doPost(e) {
     data.ecoShift || "",
     data.buyIntent || "",
     data.freeText || "",
-    data.name || "",
     data.contact || "",
     data.privacyConsent || "",
   ]);
@@ -41,7 +40,7 @@ function getOrCreateSheet_() {
     sheet.appendRow([
       "제출시각", "선호 시안", "시안 선택 이유", "보유 식물 수", "사용 습관",
       "합리적 가격대(100ml)", "품질 의심 가격", "친환경 정보 후 변화", "구매 의향",
-      "자유 의견", "이름", "연락처", "개인정보 동의",
+      "자유 의견", "연락처", "개인정보 동의",
     ]);
   }
 
